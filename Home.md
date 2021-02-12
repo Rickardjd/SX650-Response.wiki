@@ -1,0 +1,2 @@
+SX650 Response code is used to spoof the commands expected by the Panasonic SX650 Matrix from telemetry receivers. When using 3rd party receivers which do not natively support the commands the Matrix will become unresponsive whilst waiting for the responses and will default to 2 speed control. 
+It is necessary for this application to listen and to talk directly to the matrix on the RS485 and a suitable RS485 interface should be used for this purpose. 
